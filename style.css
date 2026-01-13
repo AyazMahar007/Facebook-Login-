@@ -1,0 +1,58 @@
+h1{
+    color:rgb(18, 29, 244)  ;
+}
+
+.intro{
+    font-size: large;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+div{
+    border: 2px solid black;
+    border-radius: 7px;
+    padding: 13px;
+    margin: 6em;
+    text-align:center;
+    width: 20em;
+    background-color:whitesmoke;
+}
+.login-btn {
+    background-color:rgb(18, 29, 244) ;
+    color: white;
+}
+a{
+    color: rgb(18, 29, 244);
+}
+hr {
+  border: none;
+  height:  0.5px;
+  background-color: #ccc;
+}
+.create-btn{
+    background-color:forestgreen;
+    color: white;
+}
+input{
+    width: 17em;
+    height: 2.5em;
+}
+
+.one{
+    border: 1px;
+    border-radius: 7px;
+    padding: 20px;
+    margin: 25px;
+    width: 14em;
+    background-color: white;
+}
+input{
+    font-weight:bold;
+}
+a {
+ text-decoration: none;
+}
+body{
+    background-color: blue;
+}
